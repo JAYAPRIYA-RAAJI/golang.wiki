@@ -101,3 +101,13 @@ REPOSITORY   TAG       IMAGE ID   CREATED   SIZE
 
 C:\Users\jayap>docker ps
 CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+
+Pulling the images in docker
+
+docker pull nginx 
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/31e8b9b3-6d35-4c54-83b2-60a8039d287f)
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/e8f12b75-da6a-4c30-9fb7-18481855a70f)
+
+
