@@ -6,6 +6,9 @@ Step 2:Install Golang and check the version
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/ba3483d0-6e79-49e7-b251-c008b60c5377)
 
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/8f43bff2-6718-4ce9-b04c-98fc2124c75d)
+
+
 Step 3:Install Go extension in VS code
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/1933d21f-0520-42f7-9b46-513511bb03b3)
