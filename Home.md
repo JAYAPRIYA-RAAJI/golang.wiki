@@ -110,4 +110,8 @@ docker pull nginx
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/e8f12b75-da6a-4c30-9fb7-18481855a70f)
 
+creating container
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/367d243f-385a-4295-bae6-9603dbf90960)
+
 
