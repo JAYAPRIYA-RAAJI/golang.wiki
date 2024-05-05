@@ -28,4 +28,11 @@ Creating the End points and displaying the messages
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/914d5c8c-df6a-4c94-98ef-69cd8fee14b3)
 
+Postman:
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/95b54236-cbc4-4aa6-aea9-3a60e2a55d59)
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/79177f47-869d-4342-b3c0-81ff6aff886a)
+
+
 
