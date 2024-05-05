@@ -123,4 +123,9 @@ t = teletypewriting
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/367d243f-385a-4295-bae6-9603dbf90960)
 
+CREATING DOCKER IMAGE:
+docker build . -t jayapriya28/7376211cs170
 
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/22682da2-3bd3-497f-bff7-f8237972dca8)
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/c19fe149-f601-4c5c-bc68-a4e7bee166d4)
