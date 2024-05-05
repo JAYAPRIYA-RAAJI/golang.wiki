@@ -20,3 +20,12 @@ Step 3:Install Go extension in VS code
 Step 5:Install Postman
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/343867f4-afd8-441d-80a8-ec52e365df8f)
+
+----------------------------------------------------------------------------------------------------------------
+Creating the End points and displaying the messages
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/09302714-2f9c-420f-99e6-b69ea9ade474)
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/914d5c8c-df6a-4c94-98ef-69cd8fee14b3)
+
+
