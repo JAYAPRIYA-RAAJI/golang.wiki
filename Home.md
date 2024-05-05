@@ -159,3 +159,11 @@ cmd: docker build . -t jayapriya28/7376211cs170
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/2fc79f18-ce8a-4a9b-b15f-e7ef51097a53)
 
+Reduce the size using multistage
+
+cmd: docker build . -t jayapriya28/7376211cs170-multistage
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/84bf9402-f833-4048-90b9-0d4c3abc5e3f)
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/dded1a3e-b038-44af-8d7d-adf94499b774)
+
