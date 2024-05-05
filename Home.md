@@ -24,9 +24,56 @@ Step 5:Install Postman
 ----------------------------------------------------------------------------------------------------------------
 Creating the End points and displaying the messages
 
+//go mod init hellogohttp/m/v2
+
+package main
+
+import (
+	"fmt"
+	"log"
+	"net/http"
+)
+
+func main() {
+	http.HandleFunc(" / ", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Helloworld")
+	})
+
+	http.HandleFunc("/name", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Jayapriya")
+	})
+
+	http.HandleFunc("/regnumber", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "7376211CS170")
+	})
+
+	http.HandleFunc("/department", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "computer science")
+	})
+
+	http.HandleFunc("/color", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "black")
+	})
+
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal(err)
+	}
+}
+
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/09302714-2f9c-420f-99e6-b69ea9ade474)
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/914d5c8c-df6a-4c94-98ef-69cd8fee14b3)
+
+//commands
+
+PS C:\Users\jayap\Downloads\golang> cd Code
+PS C:\Users\jayap\Downloads\golang\Code> cd http.server
+PS C:\Users\jayap\Downloads\golang\Code\http.server> go mod init hellogohttp/m/v2
+PS C:\Users\jayap\Downloads\golang\Code\http.server> go run main,go
+malformed import path "main,go": invalid char ','
+PS C:\Users\jayap\Downloads\golang\Code\http.server> go run main.go
+Server running (port=8080), route: http://localhost:8080/helloworld
 
 Postman:
 
