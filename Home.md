@@ -85,6 +85,9 @@ Postman:
 
 DOCKER:
 
+in cmd:
+docker version
+
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/ed13227c-2d10-4e65-a1b8-0f29e882b2dd)
 
 
