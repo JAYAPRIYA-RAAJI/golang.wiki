@@ -167,3 +167,19 @@ cmd: docker build . -t jayapriya28/7376211cs170-multistage
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/dded1a3e-b038-44af-8d7d-adf94499b774)
 
+Pushing images in docker hub:
+
+cmd:
+docker images
+docker login
+Authenticating with existing credentials...
+Login Succeeded
+PS C:\Users\jayap\Downloads\golang\Code\http.server> docker push jayapriya28/7376211cs170-multistage
+Using default tag: latest
+The push refers to repository [docker.io/jayapriya28/7376211cs170-multistage]
+b3c8ad0c30db: Pushed
+91f7bcfdfda8: Pushed
+05ef21d76315: Pushed
+latest: digest: sha256:918d542e42b08abee48d09cdd505d1fbf4f5cc3fc524334d217e068161278d11 size: 949
+
+![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/aa3a787f-d818-44b2-9e87-8c271aa242b4)
