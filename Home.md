@@ -116,6 +116,11 @@ docker run -idt nginx
 
 docker ps
 
+flags: -idt
+i = interactive
+d = detach(Running in background)
+t = teletypewriting
+
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/367d243f-385a-4295-bae6-9603dbf90960)
 
 
