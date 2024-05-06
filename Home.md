@@ -22,11 +22,11 @@ Step 5:Install Postman
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/343867f4-afd8-441d-80a8-ec52e365df8f)
 
 ----------------------------------------------------------------------------------------------------------------
-golang microservies:
+GOLANG MICROSERVICES
 
-Creating the End points and displaying the messages
+Creating the End points and displaying the messages:
 
-//go mod init hellogohttp/m/v2
+CMD : //go mod init hellogohttp/m/v2
 
 package main
 
@@ -35,6 +35,8 @@ import (
 	"log"
 	"net/http"
 )
+
+CODE: 
 
 func main() {
 	http.HandleFunc(" / ", func(w http.ResponseWriter, r *http.Request) {
@@ -77,7 +79,7 @@ malformed import path "main,go": invalid char ','
 PS C:\Users\jayap\Downloads\golang\Code\http.server> go run main.go
 Server running (port=8080), route: http://localhost:8080/helloworld
 
-Postman:
+POSTMAN:
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/95b54236-cbc4-4aa6-aea9-3a60e2a55d59)
 
@@ -85,14 +87,14 @@ Postman:
 
 DOCKER:
 
-in cmd:
+CMD:
 docker version
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/ed13227c-2d10-4e65-a1b8-0f29e882b2dd)
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/92d064fd-3605-4d45-9cf2-df8c94f02e5e)
 
-in cmd:
+CMD:
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/fd3e2799-ba47-4ff0-b402-d0bac0b50157)
 
@@ -102,7 +104,7 @@ REPOSITORY   TAG       IMAGE ID   CREATED   SIZE
 C:\Users\jayap>docker ps
 CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 
-Pulling the images in docker
+PULLING THE IMAGES IN DOCKER
 
 docker pull nginx 
 
@@ -110,7 +112,7 @@ docker pull nginx
 
 ![image](https://github.com/JAYAPRIYA-RAAJI/golang/assets/140185255/e8f12b75-da6a-4c30-9fb7-18481855a70f)
 
-creating container:
+CREATING CONTAINER:
 
 docker run -idt nginx
 
